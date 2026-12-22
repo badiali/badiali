@@ -13,7 +13,7 @@ Me muevo en el punto donde el diseño se encuentra con la ingeniería. Con más 
 
 ### 🎓 Background
 - **Grado en Diseño Gráfico Multimedia y Creación Digital** (Cursando actualmente)
-- **Desarrollo de Aplicaciones Web (DAW)**
+- **Grado Superior en Desarrollo de Aplicaciones Web (DAW)**
 - **Máster en Diseño Gráfico y Multimedia**
 - **Bachillerato de Artes**
 
